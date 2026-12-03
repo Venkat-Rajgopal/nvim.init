@@ -10,6 +10,8 @@ A Neovim 0.12 config: lazy.nvim, native LSP, blink.cmp, snacks.nvim. Runs on mac
 
 See **[Docs](https://venkat-rajgopal.github.io/nvim.init/)** for usage and configuration details. 
 
+[![The dashboard with its pixel-art owl. Watch the intro video on the docs site](docs/public/intro-poster.jpg)](https://venkat-rajgopal.github.io/nvim.init/)
+
 ## Quick start
 
 Needs Neovim 0.12+, `git`, a C compiler, `tree-sitter-cli`, `ripgrep`, Node.js 22+ and a [Nerd Font](https://www.nerdfonts.com/) (v3).

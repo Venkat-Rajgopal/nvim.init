@@ -30,3 +30,16 @@ features:
     details: The reference pages are generated from the config itself, so they change when it does.
     link: /guide/plugins#how-these-docs-are-built
 ---
+
+<video class="intro-video" src="/intro.mp4" poster="/intro-poster.jpg" autoplay muted loop playsinline controls aria-label="The dashboard, its pixel-art options and a few themes"></video>
+
+<style>
+.intro-video {
+  display: block;
+  width: 100%;
+  max-width: 1152px;
+  margin: 48px auto 0;
+  border-radius: 12px;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.25);
+}
+</style>
