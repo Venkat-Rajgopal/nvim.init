@@ -33,6 +33,10 @@ For a new project: `uv init && uv sync`, then open nvim in that folder. After `u
 
 `rust-analyzer` comes from rustup, not Mason: `rustup component add rust-analyzer`. Clippy runs on save.
 
+## Markdown
+
+Long lines wrap at the window edge, between words, so text fits any screen width; the file keeps its real lines. `j`/`k` move by screen line, while `5j` still moves five real lines. `<leader>mp` opens a browser preview.
+
 ## Formatting
 
 Files are formatted on save, except Markdown (prettier would realign every table) and `lazy-lock.json`. Format those with `<leader>cf`. To save once without formatting: `:noautocmd w`.
