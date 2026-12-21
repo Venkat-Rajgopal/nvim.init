@@ -12,16 +12,16 @@
 
 Neovim draws its own colours (`termguicolors`), so iTerm's colours only show in the shell and the thin padding around the editor. Give your iTerm profile the same colours as the theme you use most, and nothing changes colour when you open or quit Neovim.
 
-| Theme | iTerm preset | Download |
-| --- | --- | --- |
-| `catppuccin-macchiato` (default) | `catppuccin-macchiato.itermcolors` | [catppuccin/iterm](https://github.com/catppuccin/iterm/tree/main/colors) |
-| `catppuccin-mocha` / `-frappe` / `-latte` | `catppuccin-<flavour>.itermcolors` | [catppuccin/iterm](https://github.com/catppuccin/iterm/tree/main/colors) |
-| `tokyonight-night` / `-storm` / `-moon` / `-day` | `tokyonight_<style>.itermcolors` | [tokyonight.nvim extras](https://github.com/folke/tokyonight.nvim/tree/main/extras/iterm) |
-| `kanagawa-wave` / `-dragon` | `kanagawa.itermcolors`, `kanagawa_dragon.itermcolors` | [kanagawa.nvim extras](https://github.com/rebelot/kanagawa.nvim/tree/master/extras/iterm) |
-| `rose-pine` / `-moon` / `-dawn` | `rose-pine[-moon\|-dawn].itermcolors` | [rose-pine/iterm](https://github.com/rose-pine/iterm) |
-| `cyberdream` / `-muted` / `-light` | `cyberdream[-muted\|-light].itermcolors` | [cyberdream.nvim extras](https://github.com/scottmckendry/cyberdream.nvim/tree/main/extras/iterm2) |
-| `nordic` | `nordic.itermcolors` | [nordic.nvim platforms](https://github.com/AlexvZyl/nordic.nvim/tree/main/platforms/iTerm2) |
-| `everforest` | `Everforest Dark Med.itermcolors` | [iTerm2-Color-Schemes](https://github.com/mbadolato/iTerm2-Color-Schemes/tree/master/schemes) (community port) |
+| Theme                                            | iTerm preset                                          | Download                                                                                                       |
+| ------------------------------------------------ | ----------------------------------------------------- | -------------------------------------------------------------------------------------------------------------- |
+| `catppuccin-macchiato` (default)                 | `catppuccin-macchiato.itermcolors`                    | [catppuccin/iterm](https://github.com/catppuccin/iterm/tree/main/colors)                                       |
+| `catppuccin-mocha` / `-frappe` / `-latte`        | `catppuccin-<flavour>.itermcolors`                    | [catppuccin/iterm](https://github.com/catppuccin/iterm/tree/main/colors)                                       |
+| `tokyonight-night` / `-storm` / `-moon` / `-day` | `tokyonight_<style>.itermcolors`                      | [tokyonight.nvim extras](https://github.com/folke/tokyonight.nvim/tree/main/extras/iterm)                      |
+| `kanagawa-wave` / `-dragon`                      | `kanagawa.itermcolors`, `kanagawa_dragon.itermcolors` | [kanagawa.nvim extras](https://github.com/rebelot/kanagawa.nvim/tree/master/extras/iterm)                      |
+| `rose-pine` / `-moon` / `-dawn`                  | `rose-pine[-moon\|-dawn].itermcolors`                 | [rose-pine/iterm](https://github.com/rose-pine/iterm)                                                          |
+| `cyberdream` / `-muted` / `-light`               | `cyberdream[-muted\|-light].itermcolors`              | [cyberdream.nvim extras](https://github.com/scottmckendry/cyberdream.nvim/tree/main/extras/iterm2)             |
+| `nordic`                                         | `nordic.itermcolors`                                  | [nordic.nvim platforms](https://github.com/AlexvZyl/nordic.nvim/tree/main/platforms/iTerm2)                    |
+| `everforest`                                     | `Everforest Dark Med.itermcolors`                     | [iTerm2-Color-Schemes](https://github.com/mbadolato/iTerm2-Color-Schemes/tree/master/schemes) (community port) |
 
 `kanagawa-lotus` has no iTerm preset.
 
@@ -47,16 +47,16 @@ The font belongs to your terminal, not to Neovim: set it in the terminal's setti
 - **Nerd Font Mono**: every icon is squeezed into one cell, so icons look small next to the text.
 - **Nerd Font Propo**: for apps with proportional text, not terminals.
 
-| Font | Feel | Ligatures | Cursive italics | macOS (`brew install --cask …`) | Linux archive |
-| --- | --- | --- | --- | --- | --- |
-| Meslo (default) | Classic, Menlo-like | No | No | `font-meslo-lg-nerd-font` | `Meslo` |
-| JetBrains Mono | Tall letters, very legible | Yes | No | `font-jetbrains-mono-nerd-font` | `JetBrainsMono` |
-| Fira Code | Popular, friendly | Yes | No | `font-fira-code-nerd-font` | `FiraCode` |
-| Hack | Plain and sturdy, good at small sizes | No | No | `font-hack-nerd-font` | `Hack` |
-| Iosevka Term | Narrow: more columns fit side by side | Yes | No | `font-iosevka-term-nerd-font` | `IosevkaTerm` |
-| Caskaydia Cove | Cascadia Code (Windows Terminal) | Yes | Yes | `font-caskaydia-cove-nerd-font` | `CascadiaCode` |
-| Victor Mono | Slim, handwritten italics | Yes | Yes | `font-victor-mono-nerd-font` | `VictorMono` |
-| Maple Mono | Rounded, handwritten italics | Yes | Yes | `font-maple-mono-nf` | [Maple releases](https://github.com/subframe7536/maple-font/releases) (`MapleMono-NF`) |
+| Font            | Feel                                  | Ligatures | Cursive italics | macOS (`brew install --cask …`) | Linux archive                                                                          |
+| --------------- | ------------------------------------- | --------- | --------------- | ------------------------------- | -------------------------------------------------------------------------------------- |
+| Meslo (default) | Classic, Menlo-like                   | No        | No              | `font-meslo-lg-nerd-font`       | `Meslo`                                                                                |
+| JetBrains Mono  | Tall letters, very legible            | Yes       | No              | `font-jetbrains-mono-nerd-font` | `JetBrainsMono`                                                                        |
+| Fira Code       | Popular, friendly                     | Yes       | No              | `font-fira-code-nerd-font`      | `FiraCode`                                                                             |
+| Hack            | Plain and sturdy, good at small sizes | No        | No              | `font-hack-nerd-font`           | `Hack`                                                                                 |
+| Iosevka Term    | Narrow: more columns fit side by side | Yes       | No              | `font-iosevka-term-nerd-font`   | `IosevkaTerm`                                                                          |
+| Caskaydia Cove  | Cascadia Code (Windows Terminal)      | Yes       | Yes             | `font-caskaydia-cove-nerd-font` | `CascadiaCode`                                                                         |
+| Victor Mono     | Slim, handwritten italics             | Yes       | Yes             | `font-victor-mono-nerd-font`    | `VictorMono`                                                                           |
+| Maple Mono      | Rounded, handwritten italics          | Yes       | Yes             | `font-maple-mono-nf`            | [Maple releases](https://github.com/subframe7536/maple-font/releases) (`MapleMono-NF`) |
 
 See them side by side at [programmingfonts.org](https://www.programmingfonts.org/) or the [Nerd Fonts downloads](https://www.nerdfonts.com/font-downloads) page.
 
@@ -96,6 +96,8 @@ A project is the git repository of a file you opened recently, so projects show 
 - opens the file tree on the project with the cursor in it, so you can browse to a file (from the dashboard, the dashboard stays beside it)
 
 `p` and `<leader>fp` list up to 30 projects, with type-to-filter. The list is built from Neovim's recent files (`:oldfiles`), so a project you haven't opened a file from yet isn't in it: start `nvim` in that directory once.
+
+To take a project off the list, open `p` or `<leader>fp`, move to it and press `<C-d>` (or `dd` in normal mode). The dashboard updates straight away. Its files stay in Recent files. The removal is kept across restarts (in `~/.local/state/nvim/hidden_projects.json`) until you open a file in that project again, which puts it back.
 
 To get back to it mid-session, press `<leader>bD`. It closes every buffer, asking about unsaved changes first just as `<leader>bd` does, and closes any splits. Then it opens the dashboard with the file tree beside it. If you cancel a save prompt, nothing else changes.
 
