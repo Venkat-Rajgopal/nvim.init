@@ -24,7 +24,12 @@ return {
         desc = "Toggle focus between NvimTree and editor",
       },
     },
+    config = function(_, opts)
+      require("nvim-tree").setup(opts)
+      require("insomnia.tree_search").setup() -- the search box above the tree
+    end,
     opts = {
+      on_attach = function(bufnr) require("insomnia.tree_search").on_attach(bufnr) end,
       sync_root_with_cwd = true, -- show the project picked on the dashboard or with <leader>fp
       filters = {
         custom = { "^\\.git$", "^node_modules$", "^__pycache__$", "^\\.DS_Store$" }, -- press U in the tree to show them

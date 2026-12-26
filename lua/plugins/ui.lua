@@ -81,6 +81,8 @@ return {
             highlight = "Directory",
             separator = true, -- use a "true" to enable the default, or set your own character
           },
+          -- the search box above the tree (lua/insomnia/tree_search.lua): bufferline goes by the top window
+          { filetype = "NvimTreeSearch", text = "File Explorer", highlight = "Directory", separator = true },
         },
       },
       -- Style look: darker bar, active tab blends into the editor below it.

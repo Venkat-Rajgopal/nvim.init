@@ -44,7 +44,7 @@ local function fresh_start()
   -- Work from an editor window, not the tree, and drop any splits
   for _, w in ipairs(vim.api.nvim_tabpage_list_wins(0)) do
     local ft = vim.bo[vim.api.nvim_win_get_buf(w)].filetype
-    if ft ~= "NvimTree" and vim.api.nvim_win_get_config(w).relative == "" then
+    if ft ~= "NvimTree" and ft ~= "NvimTreeSearch" and vim.api.nvim_win_get_config(w).relative == "" then
       vim.api.nvim_set_current_win(w)
       break
     end

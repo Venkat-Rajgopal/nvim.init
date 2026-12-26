@@ -20,6 +20,21 @@ M.SKIP_DIRS = {
 -- Files, not directories: OS clutter
 M.SKIP_FILES = { ".DS_Store", "Thumbs.db" }
 
+-- Where a file picked from the file tree should open: the window used before the tree if it holds a
+-- file or the dashboard, else the first one that does. nil if there is none.
+local function editor_window()
+  local wins = vim.api.nvim_tabpage_list_wins(0)
+  table.insert(wins, 1, vim.fn.win_getid(vim.fn.winnr("#")))
+  for _, win in ipairs(wins) do
+    if vim.api.nvim_win_is_valid(win) and vim.api.nvim_win_get_config(win).relative == "" then
+      local bo = vim.bo[vim.api.nvim_win_get_buf(win)]
+      if bo.buftype == "" or bo.filetype == "snacks_dashboard" then
+        return win
+      end
+    end
+  end
+end
+
 -- Telescope find_files in the current directory. Hidden (.github, .iac) and gitignored (local
 -- notes, .env) files are included; everything in SKIP_DIRS and SKIP_FILES is not.
 function M.files()
@@ -30,7 +45,11 @@ function M.files()
   for _, file in ipairs(M.SKIP_FILES) do
     vim.list_extend(cmd, { "--glob", "!**/" .. file })
   end
-  require("telescope.builtin").find_files({ find_command = cmd })
+  local target = vim.bo.filetype == "NvimTree" and editor_window() or nil
+  require("telescope.builtin").find_files({
+    find_command = cmd,
+    get_selection_window = function() return target and vim.api.nvim_win_is_valid(target) and target or 0 end,
+  })
 end
 
 -- Projects removed from the list (<C-d> or dd in the picker), kept as { [root] = true } in a JSON

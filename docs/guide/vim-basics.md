@@ -58,6 +58,16 @@ Comments follow the file type: `--` in Lua, `#` in Python. Running it again unco
 
 Search ignores case unless you type a capital letter.
 
+## Macros
+
+| Keys          | Action                                                 |
+| ------------- | ------------------------------------------------------ |
+| `Qq` … `Q`    | Record keys into register `q` (any letter works), stop |
+| `@q` / `10@q` | Replay it once / 10 times                              |
+| `@@`          | Replay the last one again                              |
+
+Vim normally records with `q`. Here that key does nothing, because it's easy to press by accident.
+
 ## Windows and buffers
 
 | Keys                | Action                 |

@@ -121,6 +121,8 @@ The statusline (lualine) is one bar across all splits: mode, branch, diff counts
 
 The file tree (`<leader>e`) colours names by git status and hides `.git`, `node_modules`, `__pycache__` and `.DS_Store`; press `U` in the tree to show them. `<leader>tt` switches focus between the tree and the editor.
 
+The **Search files** box above the tree opens the `<leader>ff` finder: click it, or press `/` in the tree. It searches the whole project, including folders you haven't expanded. The file opens in the editor window you were last in, and `Esc` (twice from the prompt) takes you back to the tree. `/` replaces Vim's text search there; the tree's own `f` filter still works, but only sees folders that are already expanded. The box hides while the tree is the only window. It lives in `lua/insomnia/tree_search.lua`.
+
 ## Completion
 
 [blink.cmp](https://github.com/saghen/blink.cmp) shows a menu while you type and on the `:` line. Sources, in priority order: Neovim Lua API (in Lua files), language server, file paths, [friendly-snippets](https://github.com/rafamadriz/friendly-snippets), words from open buffers. Its keys are in the [keymaps reference](/reference/keymaps#completion-menu).
